@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-900 font-sans leading-[1.7] text-muted antialiased;
+    /* Ambient futuristic backdrop: orange glow up top, faint grid everywhere */
+    background-image:
+      radial-gradient(60% 40% at 50% -5%, rgba(255, 77, 41, 0.16), transparent 60%),
+      radial-gradient(40% 30% at 100% 0%, rgba(15, 49, 69, 0.55), transparent 55%),
+      linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+    background-attachment: fixed, fixed, fixed, fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold text-white;
+  }
+
+  /* Offset anchor targets so the sticky navbar doesn't cover headings */
+  section[id],
+  div[id="home"] {
+    scroll-margin-top: 84px;
+  }
+}
+
+@layer components {
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full px-7 py-2.5 text-center font-semibold transition-all duration-300;
+  }
+
+  .btn-brand {
+    @apply bg-brand text-white shadow-glow-sm hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-glow;
+  }
+
+  .btn-outline-light {
+    @apply border border-white/30 text-white backdrop-blur-sm hover:-translate-y-0.5 hover:border-brand hover:bg-white/5 hover:text-white;
+  }
+
+  /* Glass surface used by cards, navbar, modal */
+  .glass {
+    @apply border border-white/10 bg-white/[0.04] backdrop-blur-md;
+  }
+
+  /* Section intro heading block */
+  .intro {
+    @apply mb-12 text-center;
+  }
+
+  .intro .eyebrow {
+    @apply mb-3 inline-block rounded-full border border-brand/30 bg-brand/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brand;
+  }
+
+  .intro h1 {
+    @apply mx-auto mb-4 text-3xl sm:text-4xl lg:text-5xl;
+  }
+
+  .intro p {
+    @apply mx-auto max-w-xl text-muted;
+  }
+
+  /* Form fields */
+  .form-input {
+    @apply w-full rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-white placeholder-white/40 outline-none transition focus:border-brand focus:bg-white/[0.07];
+  }
+}
+
+@layer utilities {
+  /* Gradient text — white fading into the brand orange */
+  .text-gradient {
+    @apply bg-gradient-to-r from-white via-white to-brand bg-clip-text text-transparent;
+  }
+
+  /* Thin gradient hairline used as section/card separators */
+  .border-glow {
+    border-image: linear-gradient(90deg, transparent, rgba(255, 77, 41, 0.6), transparent) 1;
+  }
+}
