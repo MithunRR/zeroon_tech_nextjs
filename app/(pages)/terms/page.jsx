@@ -2,9 +2,9 @@ import LegalPage from "@/components/LegalPage";
 import { contact } from "@/lib/siteData";
 
 export const metadata = {
-  title: "Terms of Service | 1TechSpace.in",
+  title: "Terms of Service | ZeroOn Tech",
   description:
-    "The terms and conditions that govern your use of the 1TechSpace website and the engagement of our software services.",
+    "The terms and conditions that govern your use of the ZeroOn Tech website and the engagement of our software services.",
 };
 
 export default function TermsOfService() {
@@ -16,15 +16,15 @@ export default function TermsOfService() {
     >
       <h2>Acceptance of Terms</h2>
       <p>
-        By accessing or using the website <strong>1techspace.in</strong> (the &quot;Site&quot;) and
-        the services offered by 1TechSpace (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), you
+        By accessing or using the <strong>ZeroOn Tech</strong> website (the &quot;Site&quot;) and
+        the services offered by ZeroOn Tech (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), you
         agree to be bound by these Terms of Service. If you do not agree, please do not use the Site
         or our services.
       </p>
 
       <h2>Our Services</h2>
       <p>
-        1TechSpace provides software products and services, including but not limited to
+        ZeroOn Tech provides software products and services, including but not limited to
         cloud-based POS systems for restaurants and retail, e-commerce website development, custom
         software and ERP solutions, event management platforms, and AI &amp; ML solutions. Specific
         deliverables, timelines, pricing, and support terms for any engagement are defined in a
@@ -49,8 +49,8 @@ export default function TermsOfService() {
 
       <h2>Intellectual Property</h2>
       <p>
-        All content on this Site — including text, graphics, logos, the 1TechSpace name, and design
-        — is the property of 1TechSpace or its licensors and is protected by applicable laws.
+        All content on this Site — including text, graphics, logos, the ZeroOn Tech name, and design
+        — is the property of ZeroOn Tech or its licensors and is protected by applicable laws.
         Ownership of custom work delivered to clients is governed by the terms of the relevant
         project agreement.
       </p>
@@ -72,7 +72,7 @@ export default function TermsOfService() {
       <h2>Limitation of Liability</h2>
       <p>
         The Site and its content are provided on an &quot;as is&quot; basis. To the fullest extent
-        permitted by law, 1TechSpace shall not be liable for any indirect, incidental, or
+        permitted by law, ZeroOn Tech shall not be liable for any indirect, incidental, or
         consequential damages arising from your use of the Site. Any performance figures or results
         mentioned reflect specific past projects and are not a guarantee of future outcomes.
       </p>

@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <h4 className="text-2xl font-bold text-white">
-              1TechSpace<span className="text-brand">.</span>
+              <span className="text-brand">Zero</span>On Tech<span className="text-brand">.</span>
             </h4>
             <p className="mt-3 max-w-md text-sm text-muted">
               Empowering businesses with innovative software solutions. From cloud-based POS systems
@@ -72,7 +72,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10 py-5 text-center">
         <p className="mb-0 text-sm text-muted">
-          Copyright &copy; 2025 1TechSpace. All rights Reserved
+          Copyright &copy; 2025 ZeroOn Tech. All rights Reserved
         </p>
       </div>
     </footer>

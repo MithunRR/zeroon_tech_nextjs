@@ -1,8 +1,8 @@
 {
-  "name": "1techspace",
+  "name": "zeroon-tech",
   "version": "1.0.0",
   "private": true,
-  "description": "1TechSpace.in marketing site — Next.js + Tailwind CSS",
+  "description": "ZeroOn Tech marketing site — Next.js + Tailwind CSS",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

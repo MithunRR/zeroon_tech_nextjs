@@ -1,6 +1,6 @@
-# 1TechSpace.in
+# ZeroOn Tech
 
-Marketing website for 1TechSpace — built with **Next.js (App Router)** and **Tailwind CSS**.
+Marketing website for ZeroOn Tech — built with **Next.js (App Router)** and **Tailwind CSS**.
 
 This is a conversion of the original static HTML/Bootstrap site (preserved in [`legacy/`](./legacy)) to a modern React/Next.js stack. All content, images, links, and the contact form were carried over unchanged.
 
@@ -49,6 +49,6 @@ Edit there and every section updates automatically.
 
 1. Push this branch to GitHub.
 2. Import the repo at [vercel.com/new](https://vercel.com/new) — Vercel auto-detects Next.js.
-3. Add the custom domain `1techspace.in` under **Project → Settings → Domains** and update your DNS records as Vercel instructs.
+3. Add your custom domain under **Project → Settings → Domains** and update your DNS records as Vercel instructs.
 
 > Note: the `CNAME` file was only needed for GitHub Pages. On Vercel, the domain is configured in the dashboard instead.

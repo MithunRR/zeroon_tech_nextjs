@@ -35,14 +35,26 @@ export default function CaseStudies() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {caseStudies.map((cs) => (
             <CardShell key={cs.title} url={cs.url}>
-              <div className="relative overflow-hidden">
-                <Image
-                  src={cs.image}
-                  alt={cs.title}
-                  width={600}
-                  height={400}
-                  className="h-56 w-full object-cover transition duration-500 group-hover:scale-105"
-                />
+              <div className="relative h-56 overflow-hidden">
+                {cs.image ? (
+                  <Image
+                    src={cs.image}
+                    alt={cs.title}
+                    width={600}
+                    height={400}
+                    className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-surface-600 to-surface-900 p-8">
+                    <Image
+                      src={cs.logo}
+                      alt={`${cs.title} logo`}
+                      width={280}
+                      height={150}
+                      className="max-h-[65%] w-auto max-w-[70%] object-contain transition duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                )}
                 <span className="absolute left-4 top-4 rounded-full bg-brand px-3 py-0.5 text-sm font-medium text-white shadow-glow-sm">
                   {cs.tag}
                 </span>

@@ -9,9 +9,9 @@ const barlow = Barlow({
 });
 
 export const metadata = {
-  title: "1TechSpace.in | Innovative Software Solutions",
+  title: "ZeroOn Tech | Innovative Software Solutions",
   description:
-    "1TechSpace empowers businesses with innovative software solutions — cloud-based POS systems, e-commerce development, custom software, AI & ML solutions.",
+    "ZeroOn Tech empowers businesses with innovative software solutions — cloud-based POS systems, e-commerce development, custom software, AI & ML solutions.",
   icons: {
     icon: "/favicon.ico",
   },

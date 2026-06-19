@@ -36,7 +36,7 @@ export default function Navbar() {
         <div className="mx-auto max-w-6xl px-4">
           <div className="flex items-center justify-between py-3">
             <a href="/#home" className="text-[28px] font-bold text-white">
-              <span className="text-brand">1</span>TechSpace
+              <span className="text-brand">Zero</span>On Tech
               <span className="text-brand">.</span>
             </a>
 

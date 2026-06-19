@@ -9,15 +9,27 @@ import { projects } from "@/lib/siteData";
 
 function ProjectCard({ project }) {
   const inner = (
-    <div className="relative z-[2] overflow-hidden rounded-2xl border border-white/10">
-      <Image
-        src={project.image}
-        alt={project.title}
-        width={800}
-        height={600}
-        className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-      />
-      <div className="absolute inset-0 bg-gradient-to-t from-surface-900 via-surface-900/30 to-transparent" />
+    <div className="relative z-[2] h-72 overflow-hidden rounded-2xl border border-white/10 sm:h-80">
+      {project.image ? (
+        <Image
+          src={project.image}
+          alt={project.title}
+          width={800}
+          height={600}
+          className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+        />
+      ) : (
+        <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-surface-600 to-surface-900 p-10">
+          <Image
+            src={project.logo}
+            alt={`${project.title} logo`}
+            width={320}
+            height={180}
+            className="max-h-[60%] w-auto max-w-[75%] object-contain transition duration-500 group-hover:scale-105"
+          />
+        </div>
+      )}
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface-900 via-surface-900/30 to-transparent" />
       {project.url && (
         <span className="absolute right-4 top-4 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-surface-900/70 px-3 py-1 text-xs font-semibold text-white opacity-0 backdrop-blur transition group-hover:opacity-100">
           Visit site <i className="bx bx-link-external" />

@@ -33,7 +33,7 @@ export default function About() {
             <div className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-brand/20 blur-3xl" />
             <Image
               src="/img/about.png"
-              alt="About 1TechSpace"
+              alt="About ZeroOn Tech"
               width={600}
               height={600}
               className="mx-auto h-auto w-full max-w-md animate-float drop-shadow-2xl lg:max-w-full"

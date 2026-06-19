@@ -181,7 +181,7 @@ export default function ContactModal({ open, onClose }) {
               {/* Formspree honeypot spam protection */}
               <input type="text" name="_gotcha" className="hidden" tabIndex={-1} aria-hidden="true" />
               {/* Custom email subject */}
-              <input type="hidden" name="_subject" value="New Contact from 1TechSpace Website" />
+              <input type="hidden" name="_subject" value="New Contact from ZeroOn Tech Website" />
 
               <div className="lg:col-span-2">
                 <button

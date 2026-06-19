@@ -2,9 +2,9 @@ import LegalPage from "@/components/LegalPage";
 import { contact } from "@/lib/siteData";
 
 export const metadata = {
-  title: "Disclaimer | 1TechSpace.in",
+  title: "Disclaimer | ZeroOn Tech",
   description:
-    "Important disclaimers regarding the information, performance figures, testimonials, and external links presented on the 1TechSpace website.",
+    "Important disclaimers regarding the information, performance figures, testimonials, and external links presented on the ZeroOn Tech website.",
 };
 
 export default function Disclaimer() {
@@ -16,8 +16,8 @@ export default function Disclaimer() {
     >
       <h2>General Information</h2>
       <p>
-        The content on <strong>1techspace.in</strong> is published in good faith and for general
-        information only. While we strive to keep it accurate and up to date, 1TechSpace makes no
+        The content on the <strong>ZeroOn Tech</strong> website is published in good faith and for general
+        information only. While we strive to keep it accurate and up to date, ZeroOn Tech makes no
         representations or warranties of any kind, express or implied, about the completeness,
         accuracy, reliability, or availability of the website or the information it contains.
       </p>
@@ -48,14 +48,14 @@ export default function Disclaimer() {
       <p>
         This website may contain links to external sites, including portfolio projects such as
         Yourphotos.in and the Trikayafit event platform. These links are provided for convenience
-        and reference. 1TechSpace has no control over the content or availability of those sites and
+        and reference. ZeroOn Tech has no control over the content or availability of those sites and
         accepts no responsibility for them.
       </p>
 
       <h2>Limitation of Liability</h2>
       <p>
         Any reliance you place on the information on this Site is strictly at your own risk.
-        1TechSpace will not be liable for any loss or damage arising from the use of this website or
+        ZeroOn Tech will not be liable for any loss or damage arising from the use of this website or
         its content.
       </p>
 

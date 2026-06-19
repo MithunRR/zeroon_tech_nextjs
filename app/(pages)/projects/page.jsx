@@ -1,11 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { allProjects } from "@/lib/siteData";
+import { projects } from "@/lib/siteData";
 
 export const metadata = {
-  title: "Projects | 1TechSpace.in",
+  title: "Projects | ZeroOn Tech",
   description:
-    "Explore the full portfolio of software solutions built by 1TechSpace — AI platforms, event management systems, cloud POS, e-commerce, and custom business software.",
+    "Explore the portfolio of software built by ZeroOn Tech — AI-powered platforms, event management systems, and real estate solutions.",
 };
 
 function ProjectCard({ project }) {
@@ -91,17 +91,17 @@ export default function ProjectsPage() {
           <span className="mb-4 inline-block rounded-full border border-brand/30 bg-brand/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brand">
             Portfolio
           </span>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl">All Projects</h1>
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl">Our Projects</h1>
           <p className="mx-auto mt-4 max-w-2xl text-muted">
-            A complete look at the software we&apos;ve built — from AI-powered platforms and event
-            management systems to cloud POS, e-commerce, and custom business software.
+            A look at the software we&apos;ve built — from AI-powered platforms and event management
+            systems to real estate solutions.
           </p>
         </div>
       </header>
 
       <div className="mx-auto max-w-6xl px-4 py-14">
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {allProjects.map((project) => (
+          {projects.map((project) => (
             <ProjectCard key={project.title} project={project} />
           ))}
         </div>

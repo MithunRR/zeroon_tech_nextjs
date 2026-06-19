@@ -2,9 +2,9 @@ import LegalPage from "@/components/LegalPage";
 import { contact } from "@/lib/siteData";
 
 export const metadata = {
-  title: "Privacy Policy | 1TechSpace.in",
+  title: "Privacy Policy | ZeroOn Tech",
   description:
-    "How 1TechSpace collects, uses, and protects the personal information you share with us through our website and contact form.",
+    "How ZeroOn Tech collects, uses, and protects the personal information you share with us through our website and contact form.",
 };
 
 export default function PrivacyPolicy() {
@@ -12,12 +12,12 @@ export default function PrivacyPolicy() {
     <LegalPage
       title="Privacy Policy"
       updated="June 18, 2026"
-      intro="Your privacy matters to us. This policy explains what information 1TechSpace collects and how we use and protect it."
+      intro="Your privacy matters to us. This policy explains what information ZeroOn Tech collects and how we use and protect it."
     >
       <h2>Introduction</h2>
       <p>
-        1TechSpace (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) operates the website{" "}
-        <strong>1techspace.in</strong>. This Privacy Policy describes how we collect, use, and
+        ZeroOn Tech (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) operates this website{" "}
+        (the <strong>ZeroOn Tech</strong> website). This Privacy Policy describes how we collect, use, and
         safeguard your information when you visit our website or get in touch with us about our
         services, including cloud-based POS systems, e-commerce development, custom software, event
         management platforms, and AI &amp; ML solutions.
